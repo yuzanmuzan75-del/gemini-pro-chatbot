@@ -42,7 +42,7 @@ jobs:
       - name: Rename APK
         run: |
           ls android/app/build/outputs/apk/release/
-          cp android/app/build/outputs/apk/release/app-arm64-v8a-release.apk GeminiProChatbot-v1.0.2.apk
+          cp android/app/build/outputs/apk/release/app-release.apk GeminiProChatbot-v1.0.2.apk
           ls -la GeminiProChatbot-v1.0.2.apk
 
       - name: Upload APK
